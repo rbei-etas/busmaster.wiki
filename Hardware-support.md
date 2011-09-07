@@ -10,12 +10,9 @@ This page contains information on supported hardware and driver download informa
 
 ETAS devices are supported using the ETAS Hardware Service Pack.
 The HSP is available at <http://www.etas.com/en/products/download_center.php?entrylist=9751>.
-It contains the BOA run-time framework, the ETAS Drivers - ECU and Bus Interfaces (ED-EBI) and firmware files.
+It contains the run-time framework, the ETAS Drivers - ECU and Bus Interfaces (ED-EBI) and firmware files.
 
 ## Development kit
-
-ETAS provides an ECU and Bus Interfaces Integration Package (EBI-IP).
-The EBI-IP contains the BOA run-time framework, the BOA framework development Add-on and additional documentation and example files.
 
 # Intrepid
 
