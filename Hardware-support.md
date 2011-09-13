@@ -13,9 +13,7 @@ This page contains information on supported hardware and driver download informa
 
 ## Driver information
 
-ETAS devices are supported using the ETAS Hardware Service Pack.
-The HSP is available at <http://www.etas.com/en/products/download_center.php?entrylist=9751>.
-It contains the run-time framework, the ETAS Drivers - ECU and Bus Interfaces (ED-EBI) and firmware files.
+ETAS devices are supported using the ETAS [Hardware Service Pack](http://www.etas.com/en/products/download_center.php?entrylist=9751). It contains the run-time framework, the ETAS Drivers - ECU and Bus Interfaces (ED-EBI) and firmware files.
 
 ## Development kit
 
@@ -28,12 +26,11 @@ It contains the run-time framework, the ETAS Drivers - ECU and Bus Interfaces (E
 ## Driver information
 
 Intrepid devices are supported using the neoVI library.
-The driver is available as part of the [Vehicle Spy Trial](http://intrepidcs.com/support/vspytrial.htm) at <http://intrepidcs.com/modules/CmodsDownload/upload/Software/vspy3_Free.zip>.
+The driver (icsneo40.dll) is available as part of the [Vehicle Spy Trial](http://intrepidcs.com/support/vspytrial.htm).
 
 ## Development kit
 
-Intrepid provides an API documentation that contains links to download the driver.
-It is available at <http://intrepidcs.com/support/ICSDocumentation/neoVIDLL/neoFrameMain.htm>.
+Intrepid provides an [API documentation](http://intrepidcs.com/support/ICSDocumentation/neoVIDLL/neoFrameMain.htm) that contains links to download the driver.
 
 # PEAK-Systems
 
@@ -44,8 +41,7 @@ It is available at <http://intrepidcs.com/support/ICSDocumentation/neoVIDLL/neoF
 
 ## Driver information
 
-PEAK devices are supported using the PCAN API (canapi2.dll).
-It is available at <http://www.peak-system.com/fileadmin/media/files/usb.zip>
+PEAK devices are supported using the [PCAN API](http://www.peak-system.com/fileadmin/media/files/usb.zip) (canapi2.dll).
 
 ## Development kit
 
