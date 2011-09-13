@@ -4,7 +4,8 @@ This page contains information on supported hardware and driver download informa
 
 ## Supported devices
 
-* ETAS ES581.3 (using CAN_ES581)
+* ES581.2 (using CAN_ES581)
+* [ES581.3](http://www.etas.com/en/products/es581.php) (using CAN_ES581)
 * other devices (using CAN_BOA)
 
 ## Driver information
@@ -19,7 +20,7 @@ It contains the run-time framework, the ETAS Drivers - ECU and Bus Interfaces (E
 
 ## Supported devices
 
-* Intrepid ValueCAN3 (using CAN_ES581)
+* [ValueCAN3](http://intrepidcs.com/osc_store/product_info.php/cPath/21/products_id/103) (using CAN_ES581)
 
 ## Driver information
 
