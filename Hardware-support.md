@@ -4,7 +4,8 @@ This page contains information on supported hardware and driver download informa
 
 ## Supported devices
 
-* ETAS ES581.3
+* ETAS ES581.3 (using CAN_ES581)
+* other devices (using CAN_BOA)
 
 ## Driver information
 
@@ -18,7 +19,7 @@ It contains the run-time framework, the ETAS Drivers - ECU and Bus Interfaces (E
 
 ## Supported devices
 
-* Intrepid ValueCAN3
+* Intrepid ValueCAN3 (using CAN_ES581)
 
 ## Driver information
 
@@ -34,7 +35,8 @@ It is available at <http://intrepidcs.com/support/ICSDocumentation/neoVIDLL/neoF
 
 ## Supported devices
 
-* [PCAN_USB](http://www.peak-system.com/Product-Details.49+M578cbdb898b.0.html?&L=1&tx_commerce_pi1[catUid]=6&tx_commerce_pi1[showUid]=16)
+* [PCAN-USB](http://www.peak-system.com/Product-Details.49+M578cbdb898b.0.html?&L=1&tx_commerce_pi1[catUid]=6&tx_commerce_pi1[showUid]=16) (using CAN_USB_PEAK)
+* [PCAN-Dongle](http://www.peak-system.com/Produktdetails.49+M5a16c83449b.0.html?&L=1&tx_commerce_pi1[catUid]=6&tx_commerce_pi1[showUid]=18) (using CAN_PP_PEAK)
 
 ## Driver information
 
