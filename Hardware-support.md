@@ -40,7 +40,7 @@ Intrepid provides an [API documentation](http://intrepidcs.com/support/ICSDocume
 ## Supported devices
 
 * [PCAN-USB](http://www.peak-system.com/Product-Details.49+M578cbdb898b.0.html?&L=1&tx_commerce_pi1[catUid]=6&tx_commerce_pi1[showUid]=16) (using CAN_USB_PEAK)
-* [PCAN-Dongle](http://www.peak-system.com/Produktdetails.49+M5a16c83449b.0.html?&L=1&tx_commerce_pi1[catUid]=6&tx_commerce_pi1[showUid]=18) (using CAN_PP_PEAK)
+
 
 ## Driver information
 
