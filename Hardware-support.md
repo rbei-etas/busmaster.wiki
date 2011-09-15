@@ -13,7 +13,9 @@ This page contains information on supported hardware and driver download informa
 
 ## Driver information
 
-ETAS devices are supported using the ETAS [Hardware Service Pack](http://www.etas.com/en/products/download_center.php?entrylist=9751). It contains the run-time framework, the ETAS Drivers - ECU and Bus Interfaces (ED-EBI) and firmware files.
+ETAS devices (using CAN_BOA) are supported using the ETAS [Hardware Service Pack](http://www.etas.com/en/products/download_center.php?entrylist=9751). It contains the run-time framework, the ETAS Drivers - ECU and Bus Interfaces (ED-EBI) and firmware files.
+
+For ES581 devices (using CAN_ES581) please refer to the Intrepid driver information below.
 
 ## Development kit
 
