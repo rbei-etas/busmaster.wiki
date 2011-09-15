@@ -27,6 +27,7 @@ ETAS devices are supported using the ETAS [Hardware Service Pack](http://www.eta
 
 Intrepid devices are supported using the neoVI library.
 The driver (icsneo40.dll) is available as part of the [Vehicle Spy Trial](http://intrepidcs.com/support/vspytrial.htm).
+icsneo40.dll needs to be manually copied in the Windows %system32% folder.
 
 ## Development kit
 
