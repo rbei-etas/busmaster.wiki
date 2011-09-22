@@ -5,11 +5,12 @@ This page contains information on supported hardware and driver download informa
 ## Supported devices
 
 * [ES511](http://www.etas.com/en/products/es511.php) (using CAN_BOA)
-* ES581.2 (using CAN_ES581 or CAN_BOA)
-* [ES581.3](http://www.etas.com/en/products/es581.php) (using CAN_ES581 or CAN_BOA)
+* [ES581](http://www.etas.com/en/products/es581.php) (using CAN_ES581 or CAN_BOA)
 * [ES592](http://www.etas.com/en/products/es592.php) (using CAN_BOA)
 * [ES595](http://www.etas.com/en/products/es595.php) (using CAN_BOA)
 * other devices should work (using CAN_BOA)
+
+To be tested: ES51x, ES580, ES590, ES593, ES690, ES910
 
 ## Driver information
 
