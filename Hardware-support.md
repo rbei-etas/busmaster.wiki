@@ -1,4 +1,4 @@
-This page contains information on supported hardware and driver download information.
+If you get the message "Driver selection failed" in the BUSMASTER Trace Window, you might not have the correct drivers installed. This page provides information on the supported hardware and driver download information.
 
 # ETAS
 
