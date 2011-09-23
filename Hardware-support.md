@@ -28,9 +28,10 @@ For ES581 devices (using CAN_ES581) please refer to the Intrepid driver informat
 
 ## Driver information
 
-Intrepid devices are supported using the neoVI library (icsneo40.dll).
-The driver is installed as part of the [RP1210/J2534 API Installer](http://intrepidcs.com/support/rp1210j2534api.html).
-icsneo40.dll is installed in the Windows %system32% folder.
+Intrepid devices are supported using the neoVI library (icsneo40.dll). It must be installed in the Windows %system32% folder. There are two versions of the driver available.
+
+* Version 3.5.0.9 gets installed as part of the [RP1210/J2534 API Installer](http://intrepidcs.com/support/rp1210j2534api.html). This version supports just one CAN channel.
+* Version 3.5.1.67 is available as part of the [Vehicle Spy Trial](http://intrepidcs.com/support/vspytrial.htm). This version supports also the second CAN channel, e.g. ValueCAN3. icsneo40.dll needs to be manually copied in the Windows %system32% folder.
 
 ## Development kit
 
