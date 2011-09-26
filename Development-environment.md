@@ -17,9 +17,10 @@ This page provides quick links from the Development Environment documentation to
 * [Serna Free](http://www.syntext.com/products/serna-free/)
 * [DITA-OT](http://dita-ot.sourceforge.net/)
 
-# Splint - Static Source Code Tester
+# Cppcheck - Static Source Code Checker
 
-* [Splint](http://www.splint.org/)
+* [Cppcheck](http://http://cppcheck.sourceforge.net/) is recommended for the BUSMASTER
+* [Splint](http://www.splint.org/) is available for C only
 
 # TestCocoon - Source Code Coverage Tool
 
