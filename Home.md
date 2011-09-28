@@ -6,3 +6,5 @@ Pages:
 
 * [[Hardware support]]
 * [[Development Environment]]
+* [[Contribution process]]
+* [[Release process]]
