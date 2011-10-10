@@ -43,7 +43,6 @@ Intrepid provides an [API documentation](http://intrepidcs.com/support/ICSDocume
 
 * [PCAN-USB](http://www.peak-system.com/Product-Details.49+M578cbdb898b.0.html?&L=1&tx_commerce_pi1[catUid]=6&tx_commerce_pi1[showUid]=16) (using CAN_USB_PEAK)
 
-
 ## Driver information
 
 PEAK devices are supported using the [PCAN API](http://www.peak-system.com/fileadmin/media/files/usb.zip) (canapi2.dll).
@@ -51,3 +50,16 @@ PEAK devices are supported using the [PCAN API](http://www.peak-system.com/filea
 ## Development kit
 
 The [PCAN API](http://www.peak-system.com/fileadmin/media/files/usb.zip) download contains the necessary include files to use the driver.
+
+# Vector Informatik
+
+## Supported devices
+
+The support is about to be implemented. Stay tuned...
+
+## Driver information
+
+Vector devices will be supported using the [Vector XL Driver Library](http://www.vector.com/vi_xl_driver_library_en.html). The current version is [7.5](http://www.vector.com/downloads/drivers/xl_lib75.zip).
+
+## Development kit
+The [Vector XL Driver Library](http://www.vector.com/vi_xl_driver_library_en.html) includes the API. It gets installed at "C:\XL Driver Library".
