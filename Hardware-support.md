@@ -37,6 +37,18 @@ Intrepid devices are supported using the neoVI library (icsneo40.dll). It must b
 
 Intrepid provides an [API documentation](http://intrepidcs.com/support/ICSDocumentation/neoVIDLL/neoFrameMain.htm) that contains links to download the driver.
 
+# Kvaser
+
+## Supported devices
+
+The support is about to be implemented. Stay tuned...
+
+## Driver information
+Kvaser devices will be supported using the CANlib. The current version is [4.6](http://www.kvaser.com/index.php?option=com_php&Itemid=288&swprod=d15521877e47bec2e1cb7d60be963905).
+
+## Development kit
+The [Kvaser CANlib SDK](http://www.kvaser.com/en/developer/canlib.html) provides an Application Programming Interface for interfacing to all Kvaser hardware platforms. The current version is [4.6](http://www.kvaser.com/index.php?option=com_php&Itemid=288&swprod=fb35b0d68f9075389577881fa741ce63).
+
 # PEAK-Systems
 
 ## Supported devices
