@@ -46,3 +46,15 @@ Below you will find our roadmap of upcoming BUSMASTER releases.
 # Version 1.8 (2011-12-15)
 
 * Modular architecture will allow Add-ons
+
+# Version 2.0
+
+* Support of bus system LIN
+
+# Version 3.0
+
+* Redesign of user interface
+
+# Version 4.0
+
+* Support of bus system FlexRay
