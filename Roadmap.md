@@ -14,6 +14,8 @@ Below you will find our roadmap of upcoming BUSMASTER releases.
 
 * Support of Intrepid hardware devices using their neoVI library.
 * Support for second channel of ETAS ES581.3
+* All documentation migrated to DITA. From there all PDF, HTML and HTML help contents are created.
+* ETAS HW support updated from API V1.3 to current API V1.4
 * This was requested by the community: https://github.com/rbei-etas/busmaster/issues/10.
 
 # Version 1.2 (2011-11-02)
