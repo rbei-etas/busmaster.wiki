@@ -27,7 +27,7 @@ Below you will find our roadmap of upcoming BUSMASTER releases.
 
 * Support of Kvaser hardware devices using their Kvaser CAN library.
 
-# Version 1.4 (2011-12-24)
+# Version 1.4 (2011-12-14)
 
 * Import and export filters for the Vector log format (ASC).
 
