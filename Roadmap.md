@@ -10,7 +10,7 @@ Below you will find our roadmap of upcoming BUSMASTER releases.
 * Design Documentation
 * Help Document
 
-# Version 1.1 (2011-10-17)
+# Version 1.1 (2011-10-19)
 
 * Support of Intrepid hardware devices using their neoVI library.
 * Support for second channel of ETAS ES581.3
