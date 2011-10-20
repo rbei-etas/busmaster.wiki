@@ -20,7 +20,7 @@ ETAS devices are supported using the ETAS [Hardware Service Pack](http://www.eta
 
 ## Development kit
 
-# Intrepid
+# Intrepid Control Systems
 
 Please select "IntrepidCS neoVI" as hardware interface.
 
@@ -30,12 +30,11 @@ Please select "IntrepidCS neoVI" as hardware interface.
 
 ## Driver information
 
-Intrepid devices are supported using the neoVI library (icsneo40.dll). It must manually be copied to the Windows %system32% folder.
+Intrepid devices are supported using the neoVI library (icsneo40.dll). At least version 3.5.1 is required.
 
-There are two versions of the driver available:
-
-* Version 3.5.0.9 as part of the [RP1210/J2534 API Installer](http://intrepidcs.com/support/rp1210j2534api.html) has known issues and should not be used.
-* Version 3.5.1.67 as part of the [Vehicle Spy Trial](http://intrepidcs.com/support/vspytrial.htm) is recommended.
+There are two installers from Intrepid that install the icsneo40.dll in the Windows %system32% folder:
+* [RP1210/J2534 API Installer](http://intrepidcs.com/support/rp1210j2534api.html) installs Version 3.5.1.61 or higher.
+* [Vehicle Spy Trial](http://intrepidcs.com/support/vspytrial.htm) installs Version 3.5.1.67 or higher.
 
 ## Development kit
 
