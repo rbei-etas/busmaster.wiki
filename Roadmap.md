@@ -1,4 +1,5 @@
 Below you will find our roadmap of upcoming BUSMASTER releases.
+It is also available in the Milestone list within the Issue tracker: https://github.com/rbei-etas/busmaster/issues/milestones.
 
 # Version 1.0 (2011-08-29)
 
