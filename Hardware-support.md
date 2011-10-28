@@ -33,8 +33,9 @@ Please select "IntrepidCS neoVI" as hardware interface.
 Intrepid devices are supported using the neoVI library (icsneo40.dll). At least version 3.5.1 is required.
 
 There are two installers from Intrepid that install the icsneo40.dll in the Windows %system32% folder:
-* [RP1210/J2534 API Installer](http://intrepidcs.com/support/rp1210j2534api.html) installs Version 3.5.1.61 or higher.
-* [Vehicle Spy Trial](http://intrepidcs.com/support/vspytrial.htm) installs Version 3.5.1.67 or higher.
+
+* [Vehicle Spy Trial](http://intrepidcs.com/support/vspytrial.htm) installs Version 3.5.1.67 or higher and device firmware version 0.71 or higher. This installation is recommended.
+* [RP1210/J2534 API Installer](http://intrepidcs.com/support/rp1210j2534api.html) installs Version 3.5.1.61 or higher and device firmware version 0.69 or higher.
 
 ## Development kit
 
