@@ -2,10 +2,16 @@ Welcome to the BUSMASTER wiki!
 
 BUSMASTER is an engineering tool for monitoring, analysis and simulation of bus systems, conceptualized, designed and implemented by Robert Bosch Engineering and Business Solutions (RBEI). Presently it is a joint project of RBEI and ETAS.
 
-Pages:
+User Pages:
 
 * [[Roadmap]]
 * [[Hardware support]]
-* [[Development Environment]]
+* [Manual](https://github.com/downloads/rbei-etas/busmaster/4%20Help.pdf)
+
+Developer Pages:
+
+* [Development Environment Documentation](https://github.com/downloads/rbei-etas/busmaster/1%20Development%20Environment.pdf)
+* [Requirement Specification](https://github.com/downloads/rbei-etas/busmaster/2%20Requirement%20Specification.pdf)
+* [Design Document](https://github.com/downloads/rbei-etas/busmaster/3%20Design%20Document.pdf)
 * [[Contribution process]]
 * [[Release process]]
