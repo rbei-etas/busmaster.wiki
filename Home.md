@@ -4,7 +4,7 @@ BUSMASTER is an engineering tool for monitoring, analysis and simulation of bus 
 
 User Pages:
 
-* [[Roadmap]]
+* [Roadmap](https://github.com/rbei-etas/busmaster/issues/milestones)
 * [[Hardware support]]
 * [Manual](https://github.com/downloads/rbei-etas/busmaster/4%20Help.pdf)
 
