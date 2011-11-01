@@ -6,7 +6,7 @@ User Pages:
 
 * [Milestones](https://github.com/rbei-etas/busmaster/issues/milestones)
 * [[Hardware support]]
-* [Manual](https://github.com/downloads/rbei-etas/busmaster/4%20Help.pdf)
+* [User manual](https://github.com/downloads/rbei-etas/busmaster/4%20Help.pdf)
 
 Developer Pages:
 
