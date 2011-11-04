@@ -91,8 +91,10 @@ The support is available with version 1.2.0. It will support the following devic
 
 ## Driver information
 
-Vector devices will be supported using the [Vector XL Driver Library](http://www.vector.com/vi_xl_driver_library_en.html). The current version is [7.5](http://www.vector.com/downloads/drivers/xl_lib75.zip).
+Vector devices will be supported using the [Vector XL Driver Library](http://www.vector.com/vi_xl_driver_library_en.html). The current version is [7.5](http://www.vector.com/downloads/drivers/xl_lib75.zip). It gets installed at "C:\XL Driver Library".
+
+In addition the Vector Driver Setup should be run. The current version for Windows XP/Vista/7, 32 bit is [7.7.52](http://www.vector.com/downloads/drivers/Vector_Driver_Setup_7_7_52.zip). Others versions are available in the [Vector Download-Center](https://www.vector.com/vi_downloadcenter_en.html). The drivers get installed at "C:\Windows\System32\drivers".
 
 ## Development kit
 
-The [Vector XL Driver Library](http://www.vector.com/vi_xl_driver_library_en.html) includes the API. It gets installed at "C:\XL Driver Library".
+The [Vector XL Driver Library](http://www.vector.com/vi_xl_driver_library_en.html) includes the API. The current version is [7.5](http://www.vector.com/downloads/drivers/xl_lib75.zip). It gets installed at "C:\XL Driver Library".
