@@ -1,4 +1,9 @@
-# Template to ask for the redistribution of API+DLL
+# Mail templates
+
+Here are some mail templates that we use to contact hardware partners and possible contributors.
+
+## Template to ask for the redistribution of API+DLL
+Subject: Redistribution of API and driver files
 
 Dear sirs and madams,
  
