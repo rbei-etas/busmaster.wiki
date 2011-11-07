@@ -41,6 +41,22 @@ There are two installers from Intrepid that install the icsneo40.dll in the Wind
 
 Intrepid provides an [API documentation](http://intrepidcs.com/support/ICSDocumentation/neoVIDLL/neoFrameMain.htm) that contains links to download the driver.
 
+# IXXAT
+
+## Supported devices
+
+Non yet...
+
+## Driver information
+
+* http://www.ixxat.com/download_vci_v3_en.html
+* http://www.ixxat.com/download_vci_en.html
+
+## Development kit
+
+* http://www.ixxat.com/download_vci_v3_en.html
+* http://www.ixxat.com/download_vci_en.html
+
 # Kvaser
 
 Please select "Kvaser CAN" as hardware interface.
