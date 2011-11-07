@@ -7,12 +7,21 @@ Please select "ETAS BOA" respective "ETAS ES581" as hardware interface.
 ## Supported devices
 
 * [ES511](http://www.etas.com/en/products/es511.php)
-* [ES581](http://www.etas.com/en/products/es581.php)
+* [ES581](http://www.etas.com/en/products/es581.php) (only when ETAS ES581 is selected)
 * [ES592](http://www.etas.com/en/products/es592.php)
+* [ES593-D](http://www.etas.com/en/products/es593d.php)
 * [ES595](http://www.etas.com/en/products/es595.php)
 * other devices should work
 
-To be tested: ES51x, ES580, ES590, ES593, ES690, ES910
+To be tested: ES51x, ES580, ES590, ES690, ES910
+
+If your ETAS interface is connected via Ethernet and it is not found in the BUSMASTER Hardware Selection,
+try the following:
+
+* Network protection (e.g. firewall) should be down or configured to allow communication from/to the device.
+* Use a static IP address in the device's subnet.
+* Make sure the [Windows 7 Network Discovery](http://windows.microsoft.com/en-US/windows7/Enable-or-disable-network-discovery) does not change the configuration!
+* Don't run the [Hardware Service Pack](http://www.etas.com/en/products/download_center.php?entrylist=9751) before running BUSMASTER as it could change the device's IP address.
 
 ## Driver information
 
