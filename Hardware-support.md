@@ -1,4 +1,12 @@
-If you get the message "Driver selection failed" in the BUSMASTER Trace Window, you might not have the correct drivers installed. This page provides information on the supported hardware and driver download information.
+If you get the message "Driver selection failed" in the BUSMASTER Trace Window, you might not have the correct drivers installed. This page provides information on the supported hardware and driver download information:
+
+* ETAS (supported since v1.0.0)
+* Intrepid Control Systems (supported since v1.1.0)
+* IXXAT (supported in v2.1.0, see https://github.com/rbei-etas/busmaster/issues/34)
+* Kvaser (supported in v1.3.0, see https://github.com/rbei-etas/busmaster/issues/22)
+* PEAK-Systems (supported since v1.0.0)
+* Softing (not supported yet, see https://github.com/rbei-etas/busmaster/issues/73)
+* Vector Informatik (supported since v1.2.0)
 
 # ETAS
 
@@ -101,6 +109,20 @@ PEAK devices are supported using the [PCAN API](http://www.peak-system.com/filea
 ## Development kit
 
 The [PCAN API](http://www.peak-system.com/fileadmin/media/files/usb.zip) download contains the necessary include files to use the driver.
+
+# Softing
+
+## Supported devices
+
+It it intended to support all [Softing bus interfaces](http://www.softing.com/home/en/automotive-electronics/products/hardware/bus-interfaces/index.php?navanchor=3010007).
+
+## Driver information
+
+The driver is available on their [download page](http://www.softing.com/home/en/automotive-electronics/downloads/drivers-demos.php?T=2&G=1&P=5).
+
+## Development kit
+
+Softing devices can be used with their CAN-API. Softing also provides a MVCI D-PDU API that is conform to ISO 22900-2 for which we have a [feature request](https://github.com/rbei-etas/busmaster/issues/35).
 
 # Vector Informatik
 
