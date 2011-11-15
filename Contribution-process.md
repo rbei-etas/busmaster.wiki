@@ -10,4 +10,4 @@ If you want to make a code contribution, do so by:
 2. Make and test your modifications.
 3. Send us a "Pull Request".
 4. A technical review will be done by a group of RBEI and ETAS developers. In cooperation with you, the patch will be improved to meet the technical quality.
-5. Before we integrate your contribution in the official BUSMASTER repository, you need to sign the Contributor Agreement available at <https://github.com/rbei-etas/busmaster/downloads>.
+5. Before we integrate your contribution in the official BUSMASTER repository, you need to sign the Contributor Agreement available at <https://github.com/rbei-etas/busmaster/downloads>. Please send the signed copy to busmaster@etas.com.
