@@ -104,11 +104,16 @@ Please select "PEAK USB" as hardware interface.
 
 ## Driver information
 
-PEAK devices are supported using the [PCAN API](http://www.peak-system.com/fileadmin/media/files/usb.zip) (canapi2.dll).
+PEAK devices are supported using the PCAN API and the Peak OEM drivers.
+
+The PCAN API was obtained by RBEI and is delivered by BUSMASTER. It is installed as canapi2.dll in the BUSMASTER installation folder.
+
+The Peak OEM drivers are part of the following download: http://www.peak-system.com/fileadmin/media/files/usb.zip.
+Execute the contained PeakOemDrv.exe to install the drivers. The default location is C:\Program Files\PCAN\Drivers.
 
 ## Development kit
 
-The [PCAN API](http://www.peak-system.com/fileadmin/media/files/usb.zip) download contains the necessary include files to use the driver.
+The Development Kit was obtained by RBEI and is not available for free download.
 
 # Softing
 
