@@ -1,13 +1,14 @@
 If you get the message "Driver selection failed" in the BUSMASTER Trace Window, you might not have the correct drivers installed. This page provides information on the supported hardware and driver download information:
 
-* Elektrobit (no supported planned yet, see https://github.com/rbei-etas/busmaster/issues/98)
+* Elektrobit (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/98)
 * ETAS (supported in v1.0.0+)
 * Intrepid Control Systems (supported in v1.1.0+)
 * IXXAT (supported in v2.1.0+, see https://github.com/rbei-etas/busmaster/issues/34)
 * Kvaser (supported in v1.3.0+, see https://github.com/rbei-etas/busmaster/issues/22)
-* National Instruments (no supported planned yet, see https://github.com/rbei-etas/busmaster/issues/97)
+* National Instruments (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/97)
 * PEAK-Systems (supported in v1.0.0+)
-* Softing (no supported planned yet, see https://github.com/rbei-etas/busmaster/issues/73)
+* Softing (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/73)
+* VCI (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/35)
 * Vector Informatik (supported in v1.2.0+)
 
 # Elektrobit
@@ -171,6 +172,23 @@ The driver is available on their [download page](http://www.softing.com/home/en/
 ## Development kit
 
 Softing devices can be used with their CAN-API. Softing also provides a MVCI D-PDU API that is conform to ISO 22900-2 for which we have a [feature request](https://github.com/rbei-etas/busmaster/issues/35).
+
+# VCI (Vehicle Communication Interface)
+
+Not supported yet. See https://github.com/rbei-etas/busmaster/issues/35)
+
+## Supported devices
+
+* ETAS ES6515
+* [ETAS ES6520](http://www.etas.com/en/products/vci_platform.php)
+
+## Driver information
+
+t.b.d.
+
+## Development kit
+
+t.b.d.
 
 # Vector Informatik
 
