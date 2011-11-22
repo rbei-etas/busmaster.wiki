@@ -171,11 +171,11 @@ The driver is available on their [download page](http://www.softing.com/home/en/
 
 ## Development kit
 
-Softing devices can be used with their CAN-API. Softing also provides a MVCI D-PDU API that is conform to ISO 22900-2 for which we have a [feature request](https://github.com/rbei-etas/busmaster/issues/35).
+Softing devices can be used with their CAN-API or as VCIs (see below).
 
-# VCI (Vehicle Communication Interface)
+# VCI (Vehicle Communication Interfaces)
 
-Not supported yet. See https://github.com/rbei-etas/busmaster/issues/35)
+Not supported yet. See https://github.com/rbei-etas/busmaster/issues/35
 
 ## Supported devices
 
