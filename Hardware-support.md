@@ -1,15 +1,36 @@
 If you get the message "Driver selection failed" in the BUSMASTER Trace Window, you might not have the correct drivers installed. This page provides information on the supported hardware and driver download information:
 
-* ETAS (supported since v1.0.0)
-* Intrepid Control Systems (supported since v1.1.0)
-* IXXAT (supported in v2.1.0, see https://github.com/rbei-etas/busmaster/issues/34)
-* Kvaser (supported in v1.3.0, see https://github.com/rbei-etas/busmaster/issues/22)
-* PEAK-Systems (supported since v1.0.0)
-* Softing (not supported yet, see https://github.com/rbei-etas/busmaster/issues/73)
-* Vector Informatik (supported since v1.2.0)
+* Elektrobit (no supported planned yet, see https://github.com/rbei-etas/busmaster/issues/98)
+* ETAS (supported in v1.0.0+)
+* Intrepid Control Systems (supported in v1.1.0+)
+* IXXAT (supported in v2.1.0+, see https://github.com/rbei-etas/busmaster/issues/34)
+* Kvaser (supported in v1.3.0+, see https://github.com/rbei-etas/busmaster/issues/22)
+* National Instruments (no supported planned yet, see https://github.com/rbei-etas/busmaster/issues/97)
+* PEAK-Systems (supported in v1.0.0+)
+* Softing (no supported planned yet, see https://github.com/rbei-etas/busmaster/issues/73)
+* Vector Informatik (supported in v1.2.0+)
+
+# Elektrobit
+
+Not supported yet. See https://github.com/rbei-etas/busmaster/issues/98
+
+## Supported devices
+
+* http://www.eb-tresos-blog.com/autosar-4-0/solutions/tresos/eb-2100/
+* http://www.eb-tresos-blog.com/autosar-4-0/solutions/tresos/eb-5100/
+* http://www.eb-tresos-blog.com/autosar-4-0/solutions/tresos/eb-61x0/
+
+## Driver information
+
+t.b.d.
+
+## Driver information
+
+t.b.d.
 
 # ETAS
 
+The support is available in version 1.0.0+.
 Please select "ETAS BOA" respective "ETAS ES581" as hardware interface.
 
 ## Supported devices
@@ -39,6 +60,7 @@ ETAS devices are supported using the ETAS [Hardware Service Pack](http://www.eta
 
 # Intrepid Control Systems
 
+The support is available in version 1.1.0+.
 Please select "IntrepidCS neoVI" as hardware interface.
 
 ## Supported devices
@@ -60,9 +82,12 @@ Intrepid provides an [API documentation](http://intrepidcs.com/support/ICSDocume
 
 # IXXAT
 
+Not supported yet. See https://github.com/rbei-etas/busmaster/issues/34
+
 ## Supported devices
 
-Non yet...
+* [USB-to-CAN compact](http://www.ixxat.com/usb-to-can-compact-interface_en.html?navigation=28828)
+* [USB-to-CAN II](http://www.ixxat.com/usb-to-can-ii-interface_en.html?navigation=28800)
 
 ## Driver information
 
@@ -76,11 +101,10 @@ Non yet...
 
 # Kvaser
 
+The support is available in version 1.3.0+.
 Please select "Kvaser CAN" as hardware interface.
 
 ## Supported devices
-
-The support is available with version 1.3.0. It will support the following devices:
 
 * Leaf
 * Memorator
@@ -94,8 +118,25 @@ Kvaser devices will be supported using the CANlib. The current version is [4.6](
 
 The [Kvaser CANlib SDK](http://www.kvaser.com/en/developer/canlib.html) provides an Application Programming Interface for interfacing to all Kvaser hardware platforms. The current version is [4.6](http://www.kvaser.com/index.php?option=com_php&Itemid=288&swprod=fb35b0d68f9075389577881fa741ce63).
 
+# Kvaser
+
+Not supported yet. See https://github.com/rbei-etas/busmaster/issues/97
+
+## Supported devices
+
+* All bus interfaces listed at http://www.ni.com/comm/ and http://www.ni.com/can/.
+
+## Driver information
+
+t.b.d.
+
+## Development kit
+
+t.b.d.
+
 # PEAK-Systems
 
+The support is available in version 1.0.0+.
 Please select "PEAK USB" as hardware interface.
 
 ## Supported devices
@@ -117,9 +158,11 @@ The Development Kit was obtained by RBEI and is not available for free download.
 
 # Softing
 
+Not supported yet. See https://github.com/rbei-etas/busmaster/issues/73
+
 ## Supported devices
 
-It it intended to support all [Softing bus interfaces](http://www.softing.com/home/en/automotive-electronics/products/hardware/bus-interfaces/index.php?navanchor=3010007).
+* All bus interfaces listed at http://www.softing.com/home/en/automotive-electronics/products/hardware/bus-interfaces/index.php?navanchor=3010007.
 
 ## Driver information
 
@@ -131,11 +174,10 @@ Softing devices can be used with their CAN-API. Softing also provides a MVCI D-P
 
 # Vector Informatik
 
+The support is available in version 1.2.0+.
 Please select "Vector XL" as hardware interface.
 
 ## Supported devices
-
-The support is available with version 1.2.0. It will support the following devices:
 
 * CANcardXL
 * CANcaseXL
