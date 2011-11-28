@@ -52,7 +52,7 @@ These devices are not tested yet:
 
 * [ES580](http://www.etas.com/en/products/es580_pcmcia_can_bus_interface_card.php)
 * [ES910](http://www.etas.com/en/products/es910_rapid_prototyping_module.php)
-* [ES921](http://www.etas.com/en/products/es921.php) (Hint: This is an extension board for the ES9190)
+* [ES921](http://www.etas.com/en/products/es921.php) (Hint: This is an extension board for the ES910)
 
 If your ETAS interface is connected via Ethernet and it is not found in the BUSMASTER Hardware Selection,
 try the following:
