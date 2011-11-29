@@ -122,13 +122,20 @@ Please select "Kvaser CAN" as hardware interface.
 
 ## Driver information
 
-Kvaser devices will be supported using the CANlib. The current version is [4.6](http://www.kvaser.com/index.php?option=com_php&Itemid=288&swprod=d15521877e47bec2e1cb7d60be963905).
+The Kvaser library is installed by the BUSMASTER installer.
+In addition you need the Kvaser Drivers for Windows 2000/XP/Vista/Windows 7.
+The download is available at http://www.kvaser.com/downloads.html.
+Select "Driver" as "Download Type".
+The current version of the drivers is 4.6 (date 2011-11-29).
 
 ## Development kit
 
-The [Kvaser CANlib SDK](http://www.kvaser.com/en/developer/canlib.html) provides an Application Programming Interface for interfacing to all Kvaser hardware platforms. The current version is [4.6](http://www.kvaser.com/index.php?option=com_php&Itemid=288&swprod=fb35b0d68f9075389577881fa741ce63).
+The [Kvaser CANlib SDK](http://www.kvaser.com/en/developer/canlib.html) provides an Application Programming Interface for interfacing to all Kvaser hardware platforms.
+The download is available at http://www.kvaser.com/downloads.html.
+Select "Development Kits and Tools" as "Download Type".
+The current version of the SDK is 4.6 (date 2011-11-29).
 
-# Kvaser
+# National Instruments
 
 Not supported yet. See https://github.com/rbei-etas/busmaster/issues/97
 
