@@ -123,7 +123,7 @@ Please select "Kvaser CAN" as hardware interface.
 ## Driver information
 
 The Kvaser library is installed by the BUSMASTER installer.
-In addition you need the Kvaser Drivers for Windows 2000/XP/Vista/Windows 7.
+In addition you need the "Kvaser Drivers for Windows 2000/XP/Vista/Windows 7".
 The download is available at http://www.kvaser.com/downloads.html.
 Select "Driver" as "Download Type".
 The current version of the drivers is 4.6 (date 2011-11-29).
