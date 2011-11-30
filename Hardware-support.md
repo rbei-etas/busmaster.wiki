@@ -39,6 +39,7 @@ Please select "ETAS BOA" respective "ETAS ES581" as hardware interface.
 These devices work:
 
 * [ES511](http://www.etas.com/en/products/es511.php)
+* [ES580](http://www.etas.com/en/products/es580_pcmcia_can_bus_interface_card.php)
 * [ES581](http://www.etas.com/en/products/es581.php) (only when ETAS ES581 is selected)
 * [ES592](http://www.etas.com/en/products/es592.php)
 * [ES593-D](http://www.etas.com/en/products/es593d.php)
@@ -50,7 +51,6 @@ These devices do not work:
 
 These devices are not tested yet:
 
-* [ES580](http://www.etas.com/en/products/es580_pcmcia_can_bus_interface_card.php)
 * [ES910](http://www.etas.com/en/products/es910_rapid_prototyping_module.php)
 * [ES921](http://www.etas.com/en/products/es921.php) (Hint: This is an extension board for the ES910)
 
