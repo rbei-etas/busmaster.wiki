@@ -3,6 +3,7 @@ If you get the message "Driver selection failed" in the BUSMASTER Trace Window, 
 * dSpace (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/119)
 * Elektrobit (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/98)
 * ETAS (supported in v1.0.0+)
+* HiL (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/103)
 * Intrepid Control Systems (supported in v1.1.0+)
 * IXXAT (supported in v2.1.0+, see https://github.com/rbei-etas/busmaster/issues/34)
 * Kvaser (supported in v1.3.0+, see https://github.com/rbei-etas/busmaster/issues/22)
@@ -82,6 +83,22 @@ try the following:
 ETAS devices are supported using the ETAS [Hardware Service Pack](http://www.etas.com/en/products/download_center.php?entrylist=9751). It contains the hardware abstraction layer "ETAS BOA Runtime Framework" and the drivers "ETAS Drivers - ECU and Bus Interfaces" (ED-EBI).
 
 ## Development kit
+
+t.b.d.
+
+# HiL
+
+## Supported devices
+
+t.b.d.
+
+## Driver Information
+
+t.b.d.
+
+## Development kit
+
+t.b.d.
 
 # Intrepid Control Systems
 
