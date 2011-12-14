@@ -3,14 +3,14 @@ If you get the message "Driver selection failed" in the BUSMASTER Trace Window, 
 * dSpace (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/119)
 * Elektrobit (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/98)
 * ETAS (supported in v1.0.0+)
-* HiL (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/103)
+* HiL API (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/103)
 * Intrepid Control Systems (supported in v1.1.0+)
 * IXXAT (supported in v2.1.0+, see https://github.com/rbei-etas/busmaster/issues/34)
 * Kvaser (supported in v1.3.0+, see https://github.com/rbei-etas/busmaster/issues/22)
 * National Instruments (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/97)
 * PEAK-Systems (supported in v1.0.0+)
 * Softing (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/73)
-* VCI (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/35)
+* VCI API (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/35)
 * Vector Informatik (supported in v1.2.0+)
 
 # dSpace
@@ -86,7 +86,9 @@ ETAS devices are supported using the ETAS [Hardware Service Pack](http://www.eta
 
 t.b.d.
 
-# HiL
+# HiL API
+
+ASAM HiL API currently defines the standard interface regarding CAN use cases for Hardware-in-the-Loop testing.
 
 ## Supported devices
 
@@ -221,7 +223,7 @@ The driver is available on their [download page](http://www.softing.com/home/en/
 
 Softing devices can be used with their CAN-API or as VCIs (see below).
 
-# VCI (Vehicle Communication Interfaces)
+# VCI (Vehicle Communication Interfaces) API
 
 Not supported yet. See https://github.com/rbei-etas/busmaster/issues/35
 
