@@ -6,7 +6,7 @@ If you get the message "Driver selection failed" in the BUSMASTER Trace Window, 
 * HiL API (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/103)
 * Intrepid Control Systems (supported in v1.1.0+)
 * IXXAT (supported in v2.1.0+, see https://github.com/rbei-etas/busmaster/issues/34)
-* Kvaser (supported in v1.3.0+, see https://github.com/rbei-etas/busmaster/issues/22)
+* Kvaser (supported in v1.3.0+)
 * National Instruments (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/97)
 * PEAK-Systems (supported in v1.0.0+)
 * Softing (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/73)
