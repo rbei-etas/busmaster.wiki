@@ -7,6 +7,7 @@ If you get the message "Driver selection failed" in the BUSMASTER Trace Window, 
 * Intrepid Control Systems (supported in v1.1.0+)
 * IXXAT (supported in v2.1.0+, see https://github.com/rbei-etas/busmaster/issues/34)
 * Kvaser (supported in v1.3.0+)
+* MHS-Elektronik
 * National Instruments (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/97)
 * PEAK-Systems (supported in v1.0.0+)
 * Softing (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/73)
@@ -168,6 +169,28 @@ The [Kvaser CANlib SDK](http://www.kvaser.com/en/developer/canlib.html) provides
 The download is available at http://www.kvaser.com/downloads.html.
 Select "Development Kits and Tools" as "Download Type".
 The current version of the SDK is 4.6 (date 2011-11-29).
+
+# MHS-Elektronik
+
+The support is about to be integrated.
+
+## Supported devices
+
+All bus interfaces listed at http://www.mhs-elektronik.de/cgi-bin/mhs.pl?id1=2&id2=0:
+
+* Tiny-CAN I
+* Tiny-CAN II-XL
+* Tiny-CAN IV-XL
+* Tiny-CAN M1
+* Tiny-CAN M232
+
+## Driver information
+
+Tiny-CAN devices are supported using the Tiny-CAN API.
+
+## Development kit
+
+t.b.d.
 
 # National Instruments
 
