@@ -1,13 +1,14 @@
 If you get the message "Driver selection failed" in the BUSMASTER Trace Window, you might not have the correct drivers installed. This page provides information on the supported hardware and driver download information:
 
 * dSpace (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/119)
+* Eberspächer (no support planned yet)
 * Elektrobit (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/98)
 * ETAS (supported in v1.0.0+)
 * HiL API (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/103)
 * Intrepid Control Systems (supported in v1.1.0+)
 * IXXAT (supported in v2.1.0+, see https://github.com/rbei-etas/busmaster/issues/34)
 * Kvaser (supported in v1.3.0+)
-* MHS-Elektronik
+* MHS-Elektronik (about to be integrated)
 * National Instruments (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/97)
 * PEAK-Systems (supported in v1.0.0+)
 * Softing (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/73)
@@ -15,6 +16,20 @@ If you get the message "Driver selection failed" in the BUSMASTER Trace Window, 
 * Vector Informatik (supported in v1.2.0+)
 
 # dSpace
+
+## Supported devices
+
+t.b.d.
+
+## Driver Information
+
+t.b.d.
+
+## Development kit
+
+t.b.d.
+
+# Eberspächer
 
 ## Supported devices
 
