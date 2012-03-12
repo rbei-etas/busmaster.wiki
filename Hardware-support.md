@@ -12,6 +12,7 @@ If you get the message "Driver selection failed" in the BUSMASTER Trace Window, 
 * National Instruments (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/97)
 * PEAK-Systems (supported in v1.0.0+)
 * Softing (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/73)
+* sontheim (no support planned yet)
 * VCI API (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/35)
 * Vector Informatik (supported in v1.2.0+)
 
@@ -260,6 +261,23 @@ The driver is available on their [download page](http://www.softing.com/home/en/
 ## Development kit
 
 Softing devices can be used with their CAN-API or as VCIs (see below).
+
+# sontheim
+
+Not supported yet.
+
+## Supported devices
+
+An overview of CAN interfaces is available at:
+http://www.sontheim-industrie-elektronik.de/en/products/interfaces.html
+
+## Driver information
+
+t.b.d.
+
+## Development kit
+
+t.b.d.
 
 # VCI (Vehicle Communication Interfaces) API
 
