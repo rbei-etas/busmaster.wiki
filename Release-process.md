@@ -14,5 +14,5 @@ A changelog.txt file will be installed together with the application. This is ba
 It will clearly show which changes have been made since the former version.
 
 # Issue tracker
-Anytime an issue is fixed, references to the related commits will be posted to the Issue Tracker.
-After the new BUSMASTER version containing the fix is released, this download will also be referenced in the Issue Tracker, before it is finally closed.
+Anytime an issue is fixed references to the related commits will be posted to the Issue Tracker, before it is closed.
+The BUSMASTER version containing the fix is assigned in the "Milestone" field.
