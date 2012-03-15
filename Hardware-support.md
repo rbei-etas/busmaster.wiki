@@ -3,12 +3,13 @@ If you get the message "Driver selection failed" in the BUSMASTER Trace Window, 
 * dSpace (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/119)
 * Eberspächer (no support planned yet)
 * Elektrobit (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/98)
+* esd (support is currently implemented)
 * ETAS (supported in v1.0.0+)
 * HiL API (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/103)
 * Intrepid Control Systems (supported in v1.1.0+)
 * IXXAT (supported in v2.1.0+, see https://github.com/rbei-etas/busmaster/issues/34)
 * Kvaser (supported in v1.3.0+)
-* MHS-Elektronik (about to be integrated)
+* MHS-Elektronik (supported in v1.6.0+)
 * National Instruments (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/97)
 * PEAK-Systems (supported in v1.0.0+)
 * Softing (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/73)
@@ -61,6 +62,24 @@ t.b.d.
 ## Development kit
 
 t.b.d.
+
+# esd - electronc system design
+
+## Supported devices
+
+The support is about to be implemented.
+
+* [CAN-USB/2](http://www.esd.eu/esd2004/german/products/CAN/can-usb-2_e.htm)
+* [CAN-USB/Micro](http://www.esd.eu/esd2004/german/products/CAN/can-usb-micro_e.htm)
+* [CAN-USB-Mini](http://www.esd.eu/esd2004/german/products/CAN/can-usb-mini_e.htm)
+
+## Driver Information
+
+The drivers are available as part of the CAN SDK.
+
+## Development kit
+
+The CAN SDK is available at http://www.esd.eu/esd2004/german/products/Software/can_sdk_summary_e.htm
 
 # ETAS
 
