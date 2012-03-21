@@ -100,6 +100,7 @@ These devices work:
 These devices do not work:
 
 * [ES590/ES591/ES690](http://www.etas.com/en/products/es590_es591_interface_module.php)
+* ES6515, ES6516 and [ETAS ES6520](http://www.etas.com/en/products/vci_platform.php). See below for VCI devices.
 
 These devices are not tested yet:
 
@@ -305,6 +306,7 @@ Not supported yet. See https://github.com/rbei-etas/busmaster/issues/35
 ## Supported devices
 
 * ETAS ES6515
+* ETAS ES6516
 * [ETAS ES6520](http://www.etas.com/en/products/vci_platform.php)
 
 ## Driver information
