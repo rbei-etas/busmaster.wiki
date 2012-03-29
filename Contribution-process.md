@@ -7,7 +7,7 @@ Also source code integrations as easier for the project team.
 # Bug reports or feature requests
 
 Please submit bug reports or feature requests via the Issue tracker at <https://github.com/rbei-etas/busmaster/issues>.
-All issues will be labeled regarding target milestone (1 major, 1 minor or 1 bug fix release) and concerned subsystem (2 bus system, 2 hardware interface, ...).
+All issues will be labeled regarding target milestone (1.1 major, 1.2 minor or 1.3 patch release) and concerned subsystem (2 bus system, 2 hardware interface, ...).
 
 # Code contributions
 
