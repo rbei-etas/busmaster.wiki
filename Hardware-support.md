@@ -1,5 +1,6 @@
 If you get the message "Driver selection failed" in the BUSMASTER Trace Window, you might not have the correct drivers installed. This page provides information on the supported hardware and driver download information:
 
+* 8 devices (no support planned yet)
 * dSpace (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/119)
 * Eberspächer (no support planned yet)
 * Elektrobit (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/98)
@@ -16,6 +17,20 @@ If you get the message "Driver selection failed" in the BUSMASTER Trace Window, 
 * sontheim (no support planned yet)
 * VCI API (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/35)
 * Vector Informatik (supported in v1.2.0+)
+
+# 8 devices
+
+## Supported devices
+
+* [http://www.8devices.com/product/2/usb2can](USB2CAN): not supported yet
+
+## Driver Information
+
+The USB2CAN driver is available at http://www.8devices.com/product/2/usb2can/downloads.
+
+## Development kit
+
+The CANAL API description is available at http://www.8devices.com/product/2/usb2can/downloads.
 
 # dSpace
 
@@ -63,7 +78,7 @@ t.b.d.
 
 t.b.d.
 
-# esd - electronc system design
+# esd - electronic system design
 
 ## Supported devices
 
