@@ -128,7 +128,7 @@ try the following:
 * Network protection (e.g. firewall) should be down or configured to allow communication from/to the device.
 * Use a static IP address in the device's subnet.
 * Make sure the [Windows 7 Network Discovery](http://windows.microsoft.com/en-US/windows7/Enable-or-disable-network-discovery) does not change the configuration!
-* Don't run the [Hardware Service Pack](http://www.etas.com/en/products/download_center.php?entrylist=9751) before running BUSMASTER as it could change the device's IP address.
+* Don't run the [Hardware Service Pack](http://www.etas.com/en/products/hardware_products-hsp.php) before running BUSMASTER as it could change the device's IP address.
 
 ## Driver information
 
