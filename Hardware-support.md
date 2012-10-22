@@ -4,7 +4,7 @@ If you get the message "Driver selection failed" in the BUSMASTER Trace Window, 
 * dSpace (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/119)
 * Eberspächer (no support planned yet)
 * Elektrobit (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/98)
-* esd (support is currently implemented)
+* esd (no support planned yet)
 * ETAS (supported in v1.0.0+)
 * HiL API (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/103)
 * Intrepid Control Systems (supported in v1.1.0+)
@@ -82,7 +82,7 @@ t.b.d.
 
 ## Supported devices
 
-The support is about to be implemented.
+The support should cover at least the following interfaces:
 
 * [CAN-USB/2](http://www.esd.eu/esd2004/german/products/CAN/can-usb-2_e.htm)
 * [CAN-USB/Micro](http://www.esd.eu/esd2004/german/products/CAN/can-usb-micro_e.htm)
@@ -107,7 +107,7 @@ These devices work:
 
 * [ES511](http://www.etas.com/en/products/es511.php)
 * [ES580](http://www.etas.com/en/products/es580_pcmcia_can_bus_interface_card.php)
-* [ES581](http://www.etas.com/en/products/es581.php) (only when ETAS ES581 is selected)
+* [ES581](http://www.etas.com/en/products/es581.php) (see advices below)
 * [ES592](http://www.etas.com/en/products/es592.php)
 * [ES593-D](http://www.etas.com/en/products/es593d.php)
 * [ES595](http://www.etas.com/en/products/es595.php)
@@ -132,11 +132,17 @@ try the following:
 
 ## Driver information
 
-ETAS devices are supported using the ETAS [Hardware Service Pack](http://www.etas.com/en/products/download_center.php?entrylist=9751). It contains the hardware abstraction layer "ETAS BOA Runtime Framework" and the drivers "ETAS Drivers - ECU and Bus Interfaces" (ED-EBI).
+ETAS devices are supported using the ETAS [Hardware Service Pack](http://www.etas.com/en/products/hardware_products-hsp.php). It contains the hardware abstraction layer "ETAS BOA Runtime Framework" and the drivers "ETAS Drivers - ECU and Bus Interfaces" (ED-EBI).
+
+BUSMASTER in all versions up to v1.6 supports BOA v1.4. As soon as BOA v1.5 is published as stable version, BUSMASTER will be upgraded as the new version supports further hardware interfaces including the ETAS ES581 and SAE J2534 Pass-Thru devices.
+
+For ES581 devices there is a direct driver available if you select "ETAS ES581" in the "Hardware Interface" menu. This entry uses a driver library that comes in two versions. One is delivered by the ETAS HSP (ETASneo40.dll) and this one has priority over the one that is delivered by BUSMASTER (ETASneo40.dll and/or ICSneo40.dll) itself. With the HSP v9.7.0 there is a known problem with the ETAS ES581, so if you experience problems, downgrade to HSP v9.6.0.
 
 ## Development kit
 
-t.b.d.
+There is an SDK available to implement new hardware underneath the BOA framework called "ETAS BOA Framework Development Add-on", and an SDK to build applications based on BOA called "ETAS ECU and Bus Interfaces Integration Package" (EBI-IP).
+
+Both SDKs are available upon request. The necessary header files of the ETAS BOA Framework Development Add-on are part of the BUSMASTER source codes.
 
 # HiL API
 
