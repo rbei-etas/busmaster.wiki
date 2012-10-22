@@ -184,7 +184,8 @@ Intrepid provides an [API documentation](http://intrepidcs.com/support/ICSDocume
 
 # IXXAT
 
-Not supported yet. See https://github.com/rbei-etas/busmaster/issues/34
+The support is available in version 1.6.5+.
+Please select "IXXAT VCI" as hardware interface.
 
 ## Supported devices
 
@@ -229,7 +230,8 @@ The current version of the SDK is 4.6 (date 2011-11-29).
 
 # MHS-Elektronik
 
-The support is about to be integrated.
+The support is available in version 1.6.0+.
+Please select "MHS Tiny-CAN" as hardware interface.
 
 ## Supported devices
 
