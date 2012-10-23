@@ -17,6 +17,7 @@ If you get the message "Driver selection failed" in the BUSMASTER Trace Window, 
 * sontheim (no support planned yet)
 * VCI API (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/35)
 * Vector Informatik (supported in v1.2.0+)
+* VisionSystems (no support planned yet)
 
 # 8 devices
 
@@ -360,3 +361,26 @@ In addition the Vector Driver Setup should be run. The current version for Windo
 ## Development kit
 
 The [Vector XL Driver Library](http://www.vector.com/vi_xl_driver_library_en.html) includes the API. The current version is [7.5](http://www.vector.com/downloads/drivers/xl_lib75.zip). It gets installed at "C:\XL Driver Library".
+
+# Vision Systems
+
+Not supported yet.
+
+## Supported devices
+
+All devices on http://visionsystems.de/1_1_5.html should be supported:
+
+* [VScom USB-CAN ISO](http://visionsystems.de/produkte/426.html)
+* [VScom PCI-2CAN](http://visionsystems.de/produkte/423.html)
+* [VScom NET-CAN 110](http://visionsystems.de/produkte/422.html)
+* [VScom USB-CAN P](http://visionsystems.de/produkte/425.html)
+* [VScom USB-CAN](http://visionsystems.de/produkte/420.html)
+* [VScom SER-CAN](http://visionsystems.de/produkte/421.html)
+
+## Driver information
+
+A driver download is available on the download page at http://visionsystems.de/downloadcenter.php
+
+## Development kit
+
+The VSCAN API is available on the download page at http://visionsystems.de/downloadcenter.php
