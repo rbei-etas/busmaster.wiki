@@ -23,7 +23,7 @@ If you get the message "Driver selection failed" in the BUSMASTER Trace Window, 
 
 ## Supported devices
 
-* [http://www.8devices.com/product/2/usb2can](USB2CAN): not supported yet
+* [USB2CAN](http://www.8devices.com/product/2/usb2can): not supported yet
 
 ## Driver Information
 
