@@ -135,9 +135,11 @@ try the following:
 
 ETAS devices are supported using the ETAS [Hardware Service Pack](http://www.etas.com/en/products/hardware_products-hsp.php). It contains the hardware abstraction layer "ETAS BOA Runtime Framework" and the drivers "ETAS Drivers - ECU and Bus Interfaces" (ED-EBI).
 
-BUSMASTER in all versions up to v1.6 supports BOA v1.4. As soon as BOA v1.5 is published as stable version, BUSMASTER will be upgraded as the new version supports further hardware interfaces including the ETAS ES581 and SAE J2534 Pass-Thru devices.
+BUSMASTER in all versions up to v1.6 supports BOA v1.4.
 
-For ES581 devices there is a direct driver available if you select "ETAS ES581" in the "Hardware Interface" menu. This entry uses a driver library that comes in two versions. One is delivered by the ETAS HSP (ETASneo40.dll) and this one has priority over the one that is delivered by BUSMASTER (ETASneo40.dll and/or ICSneo40.dll) itself. With the HSP v9.7.0 there is a known problem with the ETAS ES581, so if you experience problems, downgrade to HSP v9.6.0.
+For ES581 devices there is a direct driver available if you select "ETAS ES581" in the "Hardware Interface" menu. This entry first tries to load ETASneo40.dll and then icsneo40.dll as fall back. BUSMASTER comes with both libraries installed in the application folder. If you experience problems with the distributed drivers try to delete one or the other library. In this case the global installed libraries are used instead.
+
+As BUSMASTER does not install anything global, e.g. in Windows System32, there should be no influence on other applications on the system. However there is one exception. The LoadLibrary of Windows is clever in the way that it detects when an equally-named library is already loaded, even if it's used by another application. So if you start BUSMASTER first, the same library is used for other applications, e.g. INCA, as well and vice-versa.
 
 ## Development kit
 
