@@ -133,7 +133,7 @@ try the following:
 
 ## Driver information
 
-ETAS devices are supported using the ETAS [Hardware Service Pack](http://www.etas.com/en/products/hardware_products-hsp.php). It contains the hardware abstraction layer "ETAS BOA Runtime Framework" and the drivers "ETAS Drivers - ECU and Bus Interfaces" (ED-EBI).
+ETAS devices are supported using the ETAS [Hardware Service Pack](http://www.etas.com/en/products/hardware_products-hsp.php). It contains the hardware abstraction layer "ETAS BOA Runtime Framework" and the drivers "ETAS Drivers - ECU and Bus Interfaces" (ED-EBI). It also contains the IP-Manager component which is necessary to automatically configure the Ethernet-connected interfaces, e.g. ES59x.
 
 BUSMASTER in all versions up to v1.6 supports BOA v1.4.
 
