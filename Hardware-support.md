@@ -1,12 +1,13 @@
 If you get the message "Driver selection failed" in the BUSMASTER Trace Window, you might not have the correct drivers installed. This page provides information on the supported hardware and driver download information:
 
 * 8 devices (no support planned yet)
+* ASAM HiL API (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/103)
 * dSpace (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/119)
 * Eberspächer (no support planned yet)
 * Elektrobit (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/98)
 * esd (no support planned yet)
 * ETAS (supported in v1.0.0+)
-* HiL API (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/103)
+* I+ME ACTIA (no support planned yet)
 * Intrepid Control Systems (supported in v1.1.0+)
 * IXXAT (supported in v1.6.5+)
 * Kvaser (supported in v1.3.0+)
@@ -32,6 +33,22 @@ The USB2CAN driver is available at http://www.8devices.com/product/2/usb2can/dow
 ## Development kit
 
 The CANAL API description is available at http://www.8devices.com/product/2/usb2can/downloads.
+
+# ASAM HiL API
+
+ASAM HiL API currently defines the standard interface regarding CAN use cases for Hardware-in-the-Loop testing.
+
+## Supported devices
+
+t.b.d.
+
+## Driver Information
+
+t.b.d.
+
+## Development kit
+
+t.b.d.
 
 # dSpace
 
@@ -147,15 +164,15 @@ There is an SDK available to implement new hardware underneath the BOA framework
 
 Both SDKs are available upon request. The necessary header files of the ETAS BOA Framework Development Add-on are part of the BUSMASTER source codes.
 
-# HiL API
+# I+ME ACTIA
 
-ASAM HiL API currently defines the standard interface regarding CAN use cases for Hardware-in-the-Loop testing.
+Currently there is only a feature request in issue #364.
 
 ## Supported devices
 
-t.b.d.
+* XS LITE
 
-## Driver Information
+## Driver information
 
 t.b.d.
 
