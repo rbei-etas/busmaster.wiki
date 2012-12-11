@@ -175,12 +175,13 @@ Currently there is only a feature request in issue #364.
 ## Driver information
 
 The driver is available via the download page:
-http://www.ime-actia.de/download.htm
+* http://www.ime-actia.de/download.htm
+* http://www.ime-actia.de/web_can/software/download_sw.htm
 
 ## Development kit
 
 The development kit is only available upon request:
-http://www.ime-actia.de/web_can/software/levelx_driver.htm
+* http://www.ime-actia.de/web_can/software/levelx_driver.htm
 
 # Intrepid Control Systems
 
