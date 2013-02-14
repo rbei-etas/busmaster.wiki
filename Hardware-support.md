@@ -121,7 +121,7 @@ Please select "ETAS BOA" respective "ETAS ES581" as hardware interface.
 
 ## Supported devices
 
-ETAS BOA supports hardware from other manufacturers as well. The following outlines the ETAS devices.
+ETAS BOA supports hardware from other manufacturers as well. The following outlines only the ETAS devices.
 
 These devices work:
 
@@ -376,8 +376,8 @@ Please select "Vector XL" as hardware interface.
 
 * CANcardXL
 * CANcaseXL
-* VN1600
-* VN1610
+* VN1610/VN1611
+* VN1630/VN1640
 * other devices should work
 
 ## Driver information
