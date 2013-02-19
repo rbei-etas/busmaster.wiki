@@ -18,7 +18,7 @@ If you get the message "Driver selection failed" in the BUSMASTER Trace Window, 
 * sontheim (no support planned yet)
 * VCI API (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/35)
 * Vector Informatik (supported in v1.2.0+)
-* VisionSystems (no support planned yet)
+* VisionSystems (supported in v1.7.0+)
 
 # 8 devices
 
@@ -392,17 +392,19 @@ The [Vector XL Driver Library](http://www.vector.com/vi_xl_driver_library_en.htm
 
 # Vision Systems
 
-Not supported yet.
+The support is available in version 1.7.0+.
+Please select "VScom" as hardware interface.
 
 ## Supported devices
 
 All devices on http://visionsystems.de/1_1_5.html should be supported:
 
 * [VScom USB-CAN ISO](http://visionsystems.de/produkte/426.html)
-* [VScom PCI-2CAN](http://visionsystems.de/produkte/423.html)
-* [VScom NET-CAN 110](http://visionsystems.de/produkte/422.html)
 * [VScom USB-CAN P](http://visionsystems.de/produkte/425.html)
 * [VScom USB-CAN](http://visionsystems.de/produkte/420.html)
+* [VScom NET-CAN 120 WLAN](http://visionsystems.de/produkte/428.html)
+* [VScom NET-CAN 110](http://visionsystems.de/produkte/422.html)
+* [VScom PCI-2CAN](http://visionsystems.de/produkte/423.html)
 * [VScom SER-CAN](http://visionsystems.de/produkte/421.html)
 
 ## Driver information
