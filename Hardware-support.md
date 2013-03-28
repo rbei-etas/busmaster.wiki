@@ -20,6 +20,10 @@ If you get the message "Driver selection failed" in the BUSMASTER Trace Window, 
 * Vector Informatik (supported in v1.2.0+)
 * VisionSystems (supported in v1.7.0+)
 
+# General note
+
+BUSMASTER does not install any driver global, e.g. in Windows System32. Therefore there should be no influence on other applications on the system. However there is one exception. The LoadLibrary of Windows is clever in the way that it detects when an equally-named library is already loaded, even if it's used by another application. So if you start BUSMASTER first, the same library is used for other applications, e.g. INCA, as well and vice-versa. This might lead to problems if use access the same hardware with two applications and different driver versions.
+
 # 8 devices
 
 ## Supported devices
@@ -158,9 +162,11 @@ ETAS devices are supported using the ETAS [Hardware Service Pack](http://www.eta
 
 BUSMASTER in all versions up to v1.6 supports BOA v1.4.
 
+## Driver information - ES581
+
 For ES581 devices there is a direct driver available if you select "ETAS ES581" in the "Hardware Interface" menu. This entry first tries to load ETASneo40.dll and then icsneo40.dll as fall back. BUSMASTER comes with both libraries installed in the application folder. If you experience problems with the distributed drivers try to delete one or the other library. In this case the global installed libraries are used instead.
 
-As BUSMASTER does not install anything global, e.g. in Windows System32, there should be no influence on other applications on the system. However there is one exception. The LoadLibrary of Windows is clever in the way that it detects when an equally-named library is already loaded, even if it's used by another application. So if you start BUSMASTER first, the same library is used for other applications, e.g. INCA, as well and vice-versa.
+Driver and firmware versions needs to be compatible. The driver usually comes with a firmware and if configured to do so (default), will automatically flash the firmware to a compatible version. If the firmware is not updated automatically, try to flash manually via the ETAS Hardware Service Pack (HSP). ES581 devices with a serial number >=40000 need a firmware version 0.84 at least.
 
 ## Development kit
 
