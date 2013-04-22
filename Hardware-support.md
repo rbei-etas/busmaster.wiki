@@ -8,6 +8,7 @@ If you get the message "Driver selection failed" in the BUSMASTER Trace Window, 
 * esd (no support planned yet)
 * ETAS (supported in v1.0.0+)
 * I+ME ACTIA (no support planned yet)
+* ifak system (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/512)
 * Intrepid Control Systems (supported in v1.1.0+)
 * IXXAT (supported in v1.6.5+)
 * Kvaser (supported in v1.3.0+)
@@ -192,6 +193,21 @@ The driver is available via the download page:
 
 The development kit is only available upon request:
 * http://www.ime-actia.de/web_can/software/levelx_driver.htm
+
+# ifak system
+
+## Supported devices
+
+It is intended to support the following devices:
+* [isCAN USB](http://www.ifak-system.com/en/communication-automation/mobile-parametration/products/iscan-usb/)
+
+## Driver Information
+
+There is a isCAN Multidriver available for download on the product page.
+
+## Development kit
+
+t.b.d.
 
 # Intrepid Control Systems
 
