@@ -14,6 +14,7 @@ If you get the message "Driver selection failed" in the BUSMASTER Trace Window, 
 * Kvaser (supported in v1.3.0+)
 * MHS-Elektronik (supported in v1.6.0+)
 * National Instruments (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/97)
+* Netronics (no support planned yet)
 * PEAK-Systems (supported in v1.0.0+)
 * Softing (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/73)
 * sontheim (no support planned yet)
@@ -315,6 +316,22 @@ t.b.d.
 ## Development kit
 
 t.b.d.
+
+# netronics
+
+Netronics Ltd. offers the CANdo interface family.
+
+## Supported devices
+
+* [CANdo](http://www.cananalyser.co.uk/): not supported yet
+
+## Driver Information
+
+The driver as well as the CANdo programmer is available as part of the CANdo Installer package available at: http://www.cananalyser.co.uk/download.html
+
+## Development kit
+
+There is a CANdo SDK available at: http://www.cananalyser.co.uk/download.html
 
 # PEAK-Systems
 
