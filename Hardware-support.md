@@ -7,6 +7,7 @@ If you get the message "Driver selection failed" in the BUSMASTER Trace Window, 
 * Elektrobit (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/98)
 * esd (no support planned yet)
 * ETAS (supported in v1.0.0+)
+* grifo (no support planned yet)
 * I+ME ACTIA (no support planned yet)
 * ifak system (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/512)
 * Intrepid Control Systems (supported in v1.1.0+)
@@ -175,6 +176,22 @@ Driver and firmware versions needs to be compatible. The driver usually comes wi
 There is an SDK available to implement new hardware underneath the BOA framework called "ETAS BOA Framework Development Add-on", and an SDK to build applications based on BOA called "ETAS ECU and Bus Interfaces Integration Package" (EBI-IP).
 
 Both SDKs are available upon request. The necessary header files of the ETAS BOA Framework Development Add-on are part of the BUSMASTER source codes.
+
+# grifo
+
+grifo offers CANUSB, which seem to be identical to the CANUSB interface from LAWICEL.
+
+## Supported devices
+
+* [CANUSB](http://www.grifo.com/VARIE/Candip/uk_canUSB.htm): not supported yet
+
+## Driver Information
+
+The CANUSB driver is available in the download section of another page: http://www.canusb.com/
+
+## Development kit
+
+The CANUSB SDK (manual and examples) is available in the download section of another page: http://www.canusb.com/
 
 # I+ME ACTIA
 
