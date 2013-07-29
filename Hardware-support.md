@@ -138,6 +138,8 @@ These devices work:
 * [ES592](http://www.etas.com/en/products/es592.php)
 * [ES593-D](http://www.etas.com/en/products/es593d.php)
 * [ES595](http://www.etas.com/en/products/es595.php)
+* [ES910](http://www.etas.com/en/products/es910_rapid_prototyping_module.php)
+* [ES921](http://www.etas.com/en/products/es921.php) (Hint: This is an extension board for the ES910)
 
 BUSMASTER has a known problem that prevents ES592, ES593-D, ES595 to be detected under Windows 7 64-Bit.
 
@@ -145,8 +147,6 @@ These devices do not work:
 
 * [ES590/ES591/ES690](http://www.etas.com/en/products/es590_es591_interface_module.php)
 * ES6515, ES6516 and [ETAS ES6520](http://www.etas.com/en/products/vci_platform.php). See below for VCI devices.
-* [ES910](http://www.etas.com/en/products/es910_rapid_prototyping_module.php)
-* [ES921](http://www.etas.com/en/products/es921.php) (Hint: This is an extension board for the ES910)
 
 If your ETAS interface is connected via Ethernet and it is not found in the BUSMASTER Hardware Selection,
 try the following:
