@@ -145,9 +145,6 @@ These devices do not work:
 
 * [ES590/ES591/ES690](http://www.etas.com/en/products/es590_es591_interface_module.php)
 * ES6515, ES6516 and [ETAS ES6520](http://www.etas.com/en/products/vci_platform.php). See below for VCI devices.
-
-These devices are not tested yet:
-
 * [ES910](http://www.etas.com/en/products/es910_rapid_prototyping_module.php)
 * [ES921](http://www.etas.com/en/products/es921.php) (Hint: This is an extension board for the ES910)
 
