@@ -16,6 +16,7 @@ If you get the message "Driver selection failed" in the BUSMASTER Trace Window, 
 * [MHS-Elektronik](Hardware-support#mhs-elektronik) (supported in v1.6.0+)
 * [National Instruments](Hardware-support#national-instruments) (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/97)
 * [Netronics](Hardware-support#netronics) (no support planned yet)
+* [NSI](Hardware-support#nsi) (support in v1.9.0+)
 * [PEAK-Systems](Hardware-support#peak-systems) (supported in v1.0.0+)
 * [Softing](Hardware-support#softing) (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/73)
 * [sontheim](Hardware-support#sontheim) (no support planned yet)
@@ -346,6 +347,30 @@ The driver as well as the CANdo programmer is available as part of the CANdo Ins
 ## Development kit
 
 There is a CANdo SDK available at: http://www.cananalyser.co.uk/download.html
+
+# NSI
+
+The support is available in version 1.9.0+.
+Please select "NSI" as hardware interface.
+
+## Supported devices
+
+The following devices are supported:
+* CAN PCMCIA family
+* CAN PCI family
+* MUXy
+* MUXy BOX.
+* MUXy light
+* MUXy 2010
+* MUXy BOX 2
+
+## Driver information
+
+t.b.d.
+
+## Development kit
+
+t.b.d.
 
 # PEAK-Systems
 
