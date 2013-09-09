@@ -359,7 +359,7 @@ The following devices are supported:
 * CAN PCMCIA family
 * CAN PCI family
 * MUXy
-* MUXy BOX.
+* MUXy BOX
 * MUXy light
 * MUXy 2010
 * MUXy BOX 2
