@@ -12,6 +12,7 @@ If you get the message "Driver selection failed" in the BUSMASTER Trace Window, 
 * [ifak system](Hardware-support#ifak-system) (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/512)
 * [Intrepid Control Systems](Hardware-support#intrepid-control-systems) (supported in v1.1.0+)
 * [IXXAT](Hardware-support#ixxat) (supported in v1.6.5+)
+* [iView](Hardware-support#iview) (supported in v1.9.0+)
 * [Kvaser](Hardware-support#kvaser) (supported in v1.3.0+)
 * [MHS-Elektronik](Hardware-support#mhs-elektronik) (supported in v1.6.0+)
 * [National Instruments](Hardware-support#national-instruments) (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/97)
@@ -267,6 +268,23 @@ Please select "IXXAT VCI" as hardware interface.
 * http://www.ixxat.com/download_vci_v3_en.html
 * http://www.ixxat.com/download_vci_en.html
 
+# i-View
+
+The support is available in version 1.9.0+.
+Please select "i-VIEW" as hardware interface.
+
+## Supported devices
+
+t.b.d.
+
+## Driver information
+
+t.b.d.
+
+## Development kit
+
+t.b.d.
+
 # Kvaser
 
 The support is available in version 1.3.0+.
@@ -351,7 +369,7 @@ There is a CANdo SDK available at: http://www.cananalyser.co.uk/download.html
 # NSI
 
 The support is available in version 1.9.0+.
-Please select "NSI" as hardware interface.
+Please select "NSI CAN-API" as hardware interface.
 
 ## Supported devices
 
