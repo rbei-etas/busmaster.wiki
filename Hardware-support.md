@@ -12,7 +12,7 @@ If you get the message "Driver selection failed" in the BUSMASTER Trace Window, 
 * [ifak system](Hardware-support#ifak-system) (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/512)
 * [Intrepid Control Systems](Hardware-support#intrepid-control-systems) (supported in v1.1.0+)
 * [IXXAT](Hardware-support#ixxat) (supported in v1.6.5+)
-* [iView](Hardware-support#iview) (supported in v1.9.0+)
+* [i-View](Hardware-support#i-view) (supported in v1.9.0+)
 * [Kvaser](Hardware-support#kvaser) (supported in v1.3.0+)
 * [MHS-Elektronik](Hardware-support#mhs-elektronik) (supported in v1.6.0+)
 * [National Instruments](Hardware-support#national-instruments) (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/97)
