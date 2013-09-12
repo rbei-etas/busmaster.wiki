@@ -373,6 +373,9 @@ Please select "NSI CAN-API" as hardware interface.
 
 ## Supported devices
 
+An overview of the devices is shown here:
+* http://www.altran.fr/a-propos-daltran/les-autres-offres-altran/nsi/outils-et-produits.html
+
 The following devices are supported:
 * CAN PCMCIA family
 * CAN PCI family
@@ -384,7 +387,8 @@ The following devices are supported:
 
 ## Driver information
 
-t.b.d.
+The driver is available via the download page:
+* http://www.altran.fr/a-propos-daltran/les-autres-offres-altran/nsi/outils-et-produits/telechargements.html
 
 ## Development kit
 
