@@ -7,6 +7,7 @@ If you get the message "Driver selection failed" in the BUSMASTER Trace Window, 
 * [Elektrobit](Hardware-support#elektrobit) (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/98)
 * [esd](Hardware-support#esd) (no support planned yet)
 * [ETAS](Hardware-support#etas) (supported in v1.0.0+)
+* [gridconnect](Hardware-support#gridconnect) (no support planned yet)
 * [grifo](Hardware-support#grifo) (no support planned yet)
 * [I+ME ACTIA](Hardware-support#ime-actia) (no support planned yet)
 * [ifak system](Hardware-support#ifak-system) (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/512)
@@ -175,6 +176,26 @@ Driver and firmware versions needs to be compatible. The driver usually comes wi
 There is an SDK available to implement new hardware underneath the BOA framework called "ETAS BOA Framework Development Add-on", and an SDK to build applications based on BOA called "ETAS ECU and Bus Interfaces Integration Package" (EBI-IP).
 
 Both SDKs are available upon request. The necessary header files of the ETAS BOA Framework Development Add-on are part of the BUSMASTER source codes.
+
+# gridconnect
+
+gridconnect offers some own interfaces and also sell CAN interfaces from PEAK.
+
+## Supported devices
+
+* [CAN USB Adapter](http://gridconnect.com/pcan/can-adapters/can-usb.html): supported via PEAK PCAN
+* [RS232 CAN Adapter](http://gridconnect.com/pcan/can-adapters/rs232-can-converter.html): not supported yet
+* [USB CAN Interface](http://gridconnect.com/pcan/can-adapters/usb-can-interface.html): not supported yet
+
+A complete list is available at http://gridconnect.com/pcan/can-adapters.html.
+
+## Driver Information
+
+Due to the documented serial protocol, the application has to directly support these interfaces. The driver supplied via the product homepage just supports the USB-to-serial FTDI chip.
+
+## Development kit
+
+The protocol used for RS232 and USB connectivity is documented at: http://gridconnect.com/media/documentation/grid_connect/CAN_USB232_UM.pdf
 
 # grifo
 
