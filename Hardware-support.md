@@ -4,6 +4,7 @@ If you get the message "Driver selection failed" in the BUSMASTER Trace Window, 
 * [ASAM HiL API](Hardware-support#asam-hil-api) (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/103)
 * [dSpace](Hardware-support#dspace) (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/119)
 * [Eberspächer](Hardware-support#eberspcher) (no support planned yet)
+* [ECOM](Hardware-support#ecom) (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/651)
 * [Elektrobit](Hardware-support#elektrobit) (no support planned yet, see https://github.com/rbei-etas/busmaster/issues/98)
 * [esd](Hardware-support#esd) (no support planned yet)
 * [ETAS](Hardware-support#etas) (supported in v1.0.0+)
@@ -87,6 +88,20 @@ t.b.d.
 ## Development kit
 
 t.b.d.
+
+# ECOM
+
+## Supported devices
+
+* [CANCapture](http://www.cancapture.com/ecom.html): not supported yet
+
+## Driver Information
+
+The ECOM device driver is available at http://www.cancapture.com/ecom.html.
+
+## Development kit
+
+Supporting documents are available at http://www.cancapture.com/ecom.html.
 
 # Elektrobit
 
