@@ -10,4 +10,5 @@ User Information:
 Developer Information:
 
 * [[Contribution process]]
+* [[Issue labels]]
 * [[Release process]]
