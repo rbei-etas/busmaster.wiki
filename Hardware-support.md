@@ -180,11 +180,11 @@ ETAS devices are supported using the ETAS [Hardware Service Pack](http://www.eta
 
 BUSMASTER in all versions up to v1.6 supports BOA v1.4.
 
-## Driver information - ES581
+## Driver information - ES581.3 (not for ES581.4)
 
-For ES581 devices there is a direct driver available if you select "ETAS ES581" in the "Hardware Interface" menu. This entry first tries to load ETASneo40.dll and then icsneo40.dll as fall back. BUSMASTER comes with both libraries installed in the application folder. If you experience problems with the distributed drivers try to delete one or the other library. In this case the global installed libraries are used instead.
+For ES581.3 devices there is a direct driver available if you select "ETAS ES581.3" in the "Hardware Interface" menu. This entry first tries to load ETASneo40.dll and then icsneo40.dll as fall back. BUSMASTER comes with both libraries installed in the application folder. If you experience problems with the distributed drivers try to delete one or the other library. In this case the global installed libraries are used instead.
 
-Driver and firmware versions needs to be compatible. The driver usually comes with a firmware and if configured to do so (default), will automatically flash the firmware to a compatible version. If the firmware is not updated automatically, try to flash manually via the ETAS Hardware Service Pack (HSP). ES581 devices with a serial number >=40000 need a firmware version 0.84 at least.
+Driver and firmware versions needs to be compatible. The driver usually comes with a firmware and if configured to do so (default), will automatically flash the firmware to a compatible version. If the firmware is not updated automatically, try to flash manually via the ETAS Hardware Service Pack (HSP). ES581.3 devices with a serial number >=40000 need a firmware version 0.84 at least.
 
 ## Development kit
 
