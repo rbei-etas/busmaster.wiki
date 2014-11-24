@@ -153,6 +153,7 @@ These devices work:
 * [ES511](http://www.etas.com/en/products/es511.php)
 * [ES580](http://www.etas.com/en/products/es580_pcmcia_can_bus_interface_card.php)
 * [ES581](http://www.etas.com/en/products/es581.php) (see advices below)
+* [ES583](http://www.etas.com/en/products/es583_usb_flexray_bus_interface.php)
 * [ES592](http://www.etas.com/en/products/es592.php)
 * [ES593-D](http://www.etas.com/en/products/es593d.php)
 * [ES595](http://www.etas.com/en/products/es595.php)
