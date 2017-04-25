@@ -153,6 +153,7 @@ These devices work:
 * [ES511](http://www.etas.com/en/products/es511.php)
 * [ES580](http://www.etas.com/en/products/es580_pcmcia_can_bus_interface_card.php)
 * [ES581](http://www.etas.com/en/products/es581.php) (see advices below)
+* [ES582](https://www.etas.com/en/contact_form.php?refPageURL=/en/contact.php) (see advices below)
 * [ES583](http://www.etas.com/en/products/es583_usb_flexray_bus_interface.php)
 * [ES592](http://www.etas.com/en/products/es592.php)
 * [ES593-D](http://www.etas.com/en/products/es593d.php)
@@ -189,6 +190,10 @@ BUSMASTER supports all current versions of BOA:
 For ES581.3 devices there is a direct driver available if you select "ETAS ES581.3" in the "Hardware Interface" menu. This entry first tries to load ETASneo40.dll and then icsneo40.dll as fall back. BUSMASTER comes with both libraries installed in the application folder. If you experience problems with the distributed drivers try to delete one or the other library. In this case the global installed libraries are used instead.
 
 Driver and firmware versions needs to be compatible. The driver usually comes with a firmware and if configured to do so (default), will automatically flash the firmware to a compatible version. If the firmware is not updated automatically, try to flash manually via the ETAS Hardware Service Pack (HSP). ES581.3 devices with a serial number >=40000 need a firmware version 0.84 at least.
+
+## Information - ES582 specific
+
+For ES582 (USB to CAN/CAN-FD/LIN) device, please contact ETAS sales for further information on technical details, pricing, availability
 
 ## Development kit
 
