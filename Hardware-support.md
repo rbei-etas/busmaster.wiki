@@ -193,7 +193,9 @@ Driver and firmware versions needs to be compatible. The driver usually comes wi
 
 ## Information - ES582 specific
 
-For ES582 (USB to CAN/CAN-FD/LIN) device, please contact ETAS sales for further information on technical details, pricing, availability
+For ES582 (USB to CAN/CAN-FD) device, please contact ETAS sales for further information on technical details, pricing, availability
+
+Note: The ES582 (USB to CAN/CAN-FD) functionalities are supported only via CAN-FD commercial add-on. Details on the add-on is available at http://rbei-etas.github.io/busmaster/Add_Ons.html
 
 ## Development kit
 
