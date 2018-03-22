@@ -155,6 +155,7 @@ These devices work:
 * [ES581](http://www.etas.com/en/products/es581.php) (see advices below)
 * [ES582](https://www.etas.com/en/contact_form.php?refPageURL=/en/contact.php) (see advices below)
 * [ES583](http://www.etas.com/en/products/es583_usb_flexray_bus_interface.php)
+* [ES584](https://www.etas.com/en/products/es584_usb_can_fd_lin_bus_interface_module.php) (see advices below)
 * [ES592](http://www.etas.com/en/products/es592.php)
 * [ES593-D](http://www.etas.com/en/products/es593d.php)
 * [ES595](http://www.etas.com/en/products/es595.php)
@@ -195,7 +196,14 @@ Driver and firmware versions needs to be compatible. The driver usually comes wi
 
 For ES582 (USB to CAN/CAN-FD) device, please contact ETAS sales for further information on technical details, pricing, availability
 
-Note: The ES582 (USB to CAN/CAN-FD) functionalities are supported only via CAN-FD commercial add-on. Details on the add-on is available at http://rbei-etas.github.io/busmaster/Add_Ons.html
+Note: The ES582 functionalities related to CAN-FD are not supported in Open Source. CAN-FD add-on is required to perform CAN-FD related activities.
+
+## Information - ES584 specific
+
+For ES584 (USB to CAN/CAN-FD/LIN) device, please contact ETAS sales for further information on technical details, pricing, availability
+
+Note: The ES584 functionalities related to CAN-FD are not supported in Open Source. CAN-FD add-on is required to perform CAN-FD related activities.
+
 
 ## Development kit
 
