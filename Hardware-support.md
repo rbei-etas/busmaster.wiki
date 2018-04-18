@@ -186,6 +186,8 @@ BUSMASTER supports all current versions of BOA:
 * BOA v1.5 since BUSMASTER v2.1.0
 * BOA v2 since BUSMASTER v2.2.0
 
+ETAS BOA Runtime Framework could now be downloaded separately at https://www.etas.com/en/downloadcenter/18102.php 
+
 ## Driver information - ES581.3 specific
 
 For ES581.3 devices there is a direct driver available if you select "ETAS ES581.3" in the "Hardware Interface" menu. This entry first tries to load ETASneo40.dll and then icsneo40.dll as fall back. BUSMASTER comes with both libraries installed in the application folder. If you experience problems with the distributed drivers try to delete one or the other library. In this case the global installed libraries are used instead.
